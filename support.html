@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nairo - 고객 지원</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF6B6B;
+            --secondary: #FF8E53;
+            --bg: #F8F9FA;
+            --text: #2D3436;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+            margin-bottom: 40px;
+        }
+        h1 { margin: 0; font-size: 2.5rem; font-weight: 800; }
+        .subtitle { opacity: 0.9; margin-top: 10px; font-weight: 500; }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+        h2 {
+            border-left: 5px solid var(--primary);
+            padding-left: 15px;
+            margin-top: 0;
+            color: #2d3436;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .faq-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .question { font-weight: bold; font-size: 1.1rem; color: #2d3436; margin-bottom: 8px; }
+        .answer { color: #636e72; }
+        
+        .contact-box {
+            background-color: #FFF0F0;
+            border: 1px solid #FFDCDC;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .email {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-top: 5px;
+            display: block;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #b2bec3;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Nairo</h1>
+        <div class="subtitle">나의 모든 기준, 나이로</div>
+    </div>
+</header>
+
+<div class="container">
+    
+    <div class="card">
+        <h2>💡 자주 묻는 질문 (FAQ)</h2>
+        
+        <div class="faq-item">
+            <div class="question">Q. 음력 생일과 기념일 계산은 정확한가요?</div>
+            <div class="answer">네, 나이로는 대한민국 공공데이터포털의 천문정보 API를 기반으로 양력/음력 변환을 수행하므로 매우 높은 정확도를 제공합니다. 다만, 역사적으로 아주 오래된 날짜의 경우 미세한 오차가 있을 수 있으니 참고용으로 활용해 주세요.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="question">Q. 개인정보는 어디에 저장되나요?</div>
+            <div class="answer">안심하세요! 나이로에 입력하신 모든 프로필 정보(이름, 생년월일, 사진 등)는 <strong>오직 사용자의 휴대폰 내부에만 저장</strong>됩니다. 외부 서버로 전송되지 않으므로 개인정보 유출 걱정 없이 사용하실 수 있습니다.</div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="question">Q. 앱 사용 중 오류가 발생했어요.</div>
+            <div class="answer">앱을 완전히 종료했다가 다시 실행해 보시거나, 최신 버전으로 업데이트해 주세요. 그래도 문제가 지속된다면 아래 이메일로 제보해 주시면 신속히 해결해 드리겠습니다.</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📧 문의하기 (Support)</h2>
+        <p>서비스 이용 중 발생하는 버그 제보, 기능 제안, 기타 문의사항은 언제든 환영합니다.</p>
+        
+        <div class="contact-box">
+            <span>고객 지원 이메일</span>
+            <span class="email">apps.hongfilms@gmail.com</span>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2024 HongFilm. All rights reserved.
+</footer>
+
+</body>
+</html>
